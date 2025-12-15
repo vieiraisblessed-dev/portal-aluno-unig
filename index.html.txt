@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Portal do Aluno – Notas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#f1f1f1}
+header{background:#e6e6e6;padding:14px;display:flex;align-items:center;justify-content:space-between}
+header .center{font-weight:600;color:#666}
+.container{padding:10px}
+.tabs{display:flex;background:#fff;border-radius:6px 6px 0 0}
+.tabs div{flex:1;text-align:center;padding:12px;font-weight:600;color:#777}
+.tabs .active{border-bottom:3px solid #1a73e8;color:#1a73e8}
+.card{background:#fff;border-radius:0 0 6px 6px;padding:10px}
+.ano{margin-bottom:10px;color:#444;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px;border-bottom:1px solid #ddd;text-align:center}
+th:nth-child(2),td:nth-child(2){text-align:left}
+.apr{color:#1b7f3a;font-weight:700}
+.rep{color:#c62828;font-weight:700}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>☰</div>
+  <div class="center">2025 • 2</div>
+  <div>🔔 ✉️</div>
+</header>
+
+<div class="container">
+  <div class="tabs">
+    <div class="active">Notas</div>
+    <div>Calendário</div>
+  </div>
+
+  <div class="card">
+    <div class="ano">Ano letivo: <strong>2025/02</strong></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Cód Turma</th>
+          <th>Disciplina</th>
+          <th>N1</th>
+          <th>N2</th>
+          <th>Total</th>
+          <th>Falta</th>
+          <th>Situação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>DRN401</td><td>DIREITO CIVIL III (OBRIGAÇÕES)</td><td>7,0</td><td>5,0</td><td>12,0</td><td>2,5%</td><td class="apr">APR</td></tr>
+        <tr><td>DRN401</td><td>DIREITO CONSTITUCIONAL III (PROCESSO CONSTITUCIONAL)</td><td>7,0</td><td>7,5</td><td>14,5</td><td>5,0%</td><td class="apr">APR</td></tr>
+        <tr><td>DRN301D</td><td>DIREITO EMPRESARIAL I (TEORIA GERAL)</td><td>6,0</td><td>6,0</td><td>12,0</td><td>0,0%</td><td class="apr">APR</td></tr>
+        <tr><td>DRN401</td><td>DIREITO EMPRESARIAL II (SOCIEDADES EMPRESARIAIS)</td><td>7,5</td><td>7,5</td><td>15,0</td><td>5,0%</td><td class="apr">APR</td></tr>
+        <tr><td>DRN401</td><td>DIREITO PENAL III (PARTE ESPECIAL)</td><td>6,5</td><td>6,5</td><td>13,0</td><td>2,5%</td><td class="apr">APR</td></tr>
+
+        <!-- ALTERAÇÃO SOLICITADA -->
+        <tr>
+          <td>DRN301D</td>
+          <td>HERMENÊUTICA (EAD)</td>
+          <td>10</td>
+          <td>10</td>
+          <td>20,0</td>
+          <td>0,0%</td>
+          <td class="apr">APR</td>
+        </tr>
+
+        <tr><td>DRN401</td><td>MEDIAÇÃO - CONCILIAÇÃO - ARBITRAGEM</td><td>6,0</td><td>2,5</td><td>7,5</td><td>10,0%</td><td class="apr">APR</td></tr>
+        <tr><td>DRN401</td><td>TEORIA DO PROCESSO</td><td>7,5</td><td>6,0</td><td>13,5</td><td>0,0%</td><td class="apr">APR</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>
